@@ -6,7 +6,7 @@
     <meta name="description" content="Iluminando - Especialistas en letreros LED, cajas de luz, bordado e impresión en alta resolución">
     <title>Iluminando - Soluciones Publicitarias con Tecnología LED</title>
 
-    <!-- Google Fonts: Inter Variable + Neonderthaw (fuente tipo neón) -->
+    <!-- Google Fonts: Inter Variable + Neonderthaw (fuente tipo neón)aa -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Neonderthaw&display=swap" rel="stylesheet">
@@ -843,76 +843,8 @@
         /* ==================== SECTION CATALOGO ==================== */
         .section-catalogo {
             padding: var(--space-24) var(--page-padding-inline);
-            background: var(--color-bg-primary);
+            background: transparent;
             position: relative;
-        }
-
-        .section-catalogo::before {
-            content: '';
-            position: absolute;
-            top: -20%;
-            right: 15%;
-            width: 750px;
-            height: 750px;
-            background: radial-gradient(
-                circle,
-                rgba(255, 215, 0, 0.09) 0%,
-                rgba(255, 215, 0, 0.045) 30%,
-                transparent 65%
-            );
-            filter: blur(85px);
-            pointer-events: none;
-            animation: floatLight3 12s ease-in-out infinite;
-            z-index: 0;
-        }
-
-        .section-catalogo::after {
-            content: '';
-            position: absolute;
-            bottom: 10%;
-            left: 5%;
-            width: 700px;
-            height: 700px;
-            background: radial-gradient(
-                circle,
-                rgba(255, 255, 255, 0.07) 0%,
-                rgba(255, 255, 255, 0.035) 30%,
-                transparent 65%
-            );
-            filter: blur(90px);
-            pointer-events: none;
-            animation: floatLight4 14s ease-in-out infinite;
-            z-index: 0;
-        }
-
-        @keyframes floatLight3 {
-            0%, 100% {
-                transform: translate(0, 0) scale(1);
-                opacity: 0.5;
-            }
-            33% {
-                transform: translate(60px, -50px) scale(1.2);
-                opacity: 0.7;
-            }
-            66% {
-                transform: translate(-40px, 40px) scale(0.9);
-                opacity: 0.6;
-            }
-        }
-
-        @keyframes floatLight4 {
-            0%, 100% {
-                transform: translate(0, 0) scale(1);
-                opacity: 0.4;
-            }
-            40% {
-                transform: translate(-70px, 60px) scale(1.15);
-                opacity: 0.65;
-            }
-            80% {
-                transform: translate(30px, -30px) scale(1.05);
-                opacity: 0.55;
-            }
         }
 
         .productos-grid {
@@ -948,6 +880,13 @@
             font-size: 3rem;
             position: relative;
             overflow: hidden;
+        }
+
+        .producto-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
         }
 
         .producto-image::after {
@@ -994,6 +933,17 @@
             font-size: 0.875rem;
             color: var(--color-text-tertiary);
             line-height: 1.5;
+            margin-bottom: var(--space-3);
+        }
+
+        .producto-precio {
+            font-size: 1.5rem;
+            font-weight: var(--font-weight-bold);
+            color: var(--color-neon-gold);
+            margin-top: var(--space-4);
+            text-shadow:
+                0 0 8px rgba(201, 169, 97, 0.5),
+                0 0 16px rgba(201, 169, 97, 0.3);
         }
 
         /* ==================== FOOTER ==================== */
@@ -1191,93 +1141,93 @@
             </div>
 
             <div class="productos-grid">
-                <!-- Producto 1: Letreros LED -->
+                <!-- Producto 1: Plotter de Impresión -->
                 <div class="producto-card">
                     <div class="producto-image">
-                        ✨
-                    </div>
-                    <div class="producto-content">
-                        <span class="producto-tag">LED Neon Flex</span>
-                        <h3 class="producto-title">Letreros Personalizados</h3>
-                        <p class="producto-description">
-                            Diseños únicos con tecnología LED neon flex de alta durabilidad
-                            y bajo consumo energético.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Producto 2: Cajas de Luz -->
-                <div class="producto-card">
-                    <div class="producto-image">
-                        💫
-                    </div>
-                    <div class="producto-content">
-                        <span class="producto-tag">Iluminación</span>
-                        <h3 class="producto-title">Cajas de Luz</h3>
-                        <p class="producto-description">
-                            Cajas de luz profesionales con iluminación LED uniforme,
-                            perfectas para escaparates y fachadas.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Producto 3: Bordado -->
-                <div class="producto-card">
-                    <div class="producto-image">
-                        🧵
-                    </div>
-                    <div class="producto-content">
-                        <span class="producto-tag">Textil</span>
-                        <h3 class="producto-title">Bordado Personalizado</h3>
-                        <p class="producto-description">
-                            Servicio de bordado de alta calidad para uniformes,
-                            gorras, camisetas y más.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Producto 4: Impresión -->
-                <div class="producto-card">
-                    <div class="producto-image">
-                        🖨️
+                        <img src="catalogo/plotter-alta-resolucion.png" alt="Plotter de Impresión">
                     </div>
                     <div class="producto-content">
                         <span class="producto-tag">Alta Resolución</span>
-                        <h3 class="producto-title">Impresión Digital</h3>
+                        <h3 class="producto-title">Plotter de Impresión</h3>
                         <p class="producto-description">
-                            Impresión en alta resolución para lonas, vinilos,
-                            canvas y diversos materiales publicitarios.
+                            Impresión de alta calidad para lonas, vinilos y materiales publicitarios de gran formato.
                         </p>
+                        <p class="producto-precio">$0.00</p>
                     </div>
                 </div>
 
-                <!-- Producto 5: Cursos LED -->
+                <!-- Producto 2: Anuncio Neón -->
                 <div class="producto-card">
                     <div class="producto-image">
-                        📚
+                        <img src="catalogo/anuncios-neon.png" alt="Anuncio Neón">
                     </div>
                     <div class="producto-content">
-                        <span class="producto-tag">Capacitación</span>
-                        <h3 class="producto-title">Cursos LED Neon Flex</h3>
+                        <span class="producto-tag">LED Neon</span>
+                        <h3 class="producto-title">Anuncio Neón</h3>
                         <p class="producto-description">
-                            Aprende a diseñar e instalar letreros LED neon flex
-                            con instructores especializados.
+                            Letreros luminosos con tecnología LED neon flex, personalizados según tu diseño.
                         </p>
+                        <p class="producto-precio">$0.00</p>
                     </div>
                 </div>
 
-                <!-- Producto 6: Diseño Personalizado -->
+                <!-- Producto 3: Letras 3D -->
                 <div class="producto-card">
                     <div class="producto-image">
-                        🎨
+                        <img src="catalogo/letras-3d.png" alt="Letras 3D">
                     </div>
                     <div class="producto-content">
-                        <span class="producto-tag">Diseño</span>
-                        <h3 class="producto-title">Diseño Gráfico</h3>
+                        <span class="producto-tag">Dimensional</span>
+                        <h3 class="producto-title">Letras 3D</h3>
                         <p class="producto-description">
-                            Servicio de diseño gráfico profesional para todos
-                            tus proyectos publicitarios.
+                            Letras tridimensionales con acabados premium, ideales para fachadas y espacios comerciales.
                         </p>
+                        <p class="producto-precio">$0.00</p>
+                    </div>
+                </div>
+
+                <!-- Producto 4: Dimmer Control -->
+                <div class="producto-card">
+                    <div class="producto-image">
+                        <img src="catalogo/dimmer-control.png" alt="Dimmer Control">
+                    </div>
+                    <div class="producto-content">
+                        <span class="producto-tag">Control</span>
+                        <h3 class="producto-title">Dimmer Control</h3>
+                        <p class="producto-description">
+                            Control de intensidad luminosa con tecnología avanzada para tus instalaciones LED.
+                        </p>
+                        <p class="producto-precio">$0.00</p>
+                    </div>
+                </div>
+
+                <!-- Producto 5: Dimmer Manual -->
+                <div class="producto-card">
+                    <div class="producto-image">
+                        <img src="catalogo/dimmer-manual.png" alt="Dimmer Manual">
+                    </div>
+                    <div class="producto-content">
+                        <span class="producto-tag">Manual</span>
+                        <h3 class="producto-title">Dimmer Manual</h3>
+                        <p class="producto-description">
+                            Regulador de intensidad manual, fácil de usar y compatible con sistemas LED.
+                        </p>
+                        <p class="producto-precio">$0.00</p>
+                    </div>
+                </div>
+
+                <!-- Producto 6: Tira Flex Neón -->
+                <div class="producto-card">
+                    <div class="producto-image">
+                        <img src="catalogo/colores.png" alt="Tira Flex Neón">
+                    </div>
+                    <div class="producto-content">
+                        <span class="producto-tag">Flexible</span>
+                        <h3 class="producto-title">Tira Flex Neón</h3>
+                        <p class="producto-description">
+                            Tiras LED flexibles con efecto neón, disponibles en múltiples colores y longitudes.
+                        </p>
+                        <p class="producto-precio">$0.00</p>
                     </div>
                 </div>
             </div>
@@ -1308,9 +1258,9 @@
 
             <div class="footer-section">
                 <h3>Contacto</h3>
-                <p>📧 info@iluminando.com</p>
-                <p>📱 +52 (55) 1234-5678</p>
-                <p>📍 Ciudad de México</p>
+                <p>📧 iluminando.gdlmx@gmail.com</p>
+                <p>📱 33 2535 8437</p>
+                <p>📍 Juan Manuel 204, Guadalajara, México</p>
             </div>
         </div>
 
